@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-porcelain: #FCFBF9;
+    --bg-sage: #EEF4EF;
+    --bg-blush: #FAF0F2;
+    --ink-charcoal: #23272A;
+    --gold-primary: #C5A059;
+    --gold-hover: #B08B43;
+    --gold-light: #F6EEDB;
+  }
+
+  body {
+    background-color: var(--bg-porcelain);
+    color: var(--ink-charcoal);
+  }
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #D4AF6A 0%, #B89047 100%);
+  color: #FFFFFF;
+  border: 1px solid #A88038;
+  box-shadow: 0 4px 14px rgba(197, 160, 89, 0.25);
+  transition: all 0.25s ease;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #DFBC78 0%, #C2994E 100%);
+  box-shadow: 0 6px 20px rgba(197, 160, 89, 0.38);
+  transform: translateY(-1px);
+}
+.font-poem {
+  font-family: var(--font-serif), var(--font-bengali), serif;
+}
